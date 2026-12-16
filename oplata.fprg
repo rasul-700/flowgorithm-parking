@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="&#1086;&#1087;&#1083;&#1072;&#1090;&#1072;"/>
+        <attribute name="authors" value="Ravshanov-Rasul"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-16 10:07:58 "/>
+        <attribute name="created" value="UmF2c2hhbm92LVJhc3VsO1BDLTEzOzIwMjYtMTItMTY7IjA5OjQ3OjExICI7MzAwNQ=="/>
+        <attribute name="edited" value="UmF2c2hhbm92LVJhc3VsO1BDLTEzOzIwMjYtMTItMTY7IjEwOjA3OjU4ICI7MjszMTEz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="minutes" type="Integer" array="False" size=""/>
+            <declare name="hours" type="Integer" array="False" size=""/>
+            <declare name="fee" type="Integer" array="False" size=""/>
+            <input variable="minutes"/>
+            <assign variable="hours" expression="0"/>
+            <while expression="hours*60 &lt; minutes">
+                <assign variable="hours" expression="hours+1"/>
+            </while>
+            <assign variable="fee" expression="hours*3000"/>
+            <output expression="&quot;&#1050; &#1086;&#1087;&#1083;&#1072;&#1090;&#1077;: &quot; &amp; fee" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
