@@ -4,10 +4,10 @@
         <attribute name="name" value="&#1086;&#1087;&#1083;&#1072;&#1090;&#1072;"/>
         <attribute name="authors" value="Ravshanov-Rasul"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-17 09:27:10 "/>
+        <attribute name="saved" value="2026-12-17 10:38:19 "/>
         <attribute name="created" value="UmF2c2hhbm92LVJhc3VsO1BDLTEzOzIwMjYtMTItMTY7IjA5OjQ3OjExICI7MzAwNQ=="/>
         <attribute name="edited" value="UmF2c2hhbm92LVJhc3VsO1BDLTEzOzIwMjYtMTItMTY7IjEwOjUwOjQwICI7NDszMTA0"/>
-        <attribute name="edited" value="VXNlcjtERVNLVE9QLTIxT1JORkY7MjAyNi0xMi0xNzsiMDk6Mjc6MTAgIjsxOzI3Nzk="/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLTIxT1JORkY7MjAyNi0xMi0xNzsiMTA6Mzg6MTkgIjsyOzI3ODM="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -57,11 +57,11 @@
                     </if>
                 </then>
                 <else>
-                    <output expression="&quot;&#1084;&#1072;&#1096;&#1080;&#1085;&#1072;: &quot; &amp; cars" newline="True"/>
-                    <output expression="&quot;&#1074;&#1099;&#1088;&#1091;&#1095;&#1082;&#1072;: &quot; &amp; revenue" newline="True"/>
+                    <input variable="minutes"/>
                 </else>
             </if>
-            <input variable="minutes"/>
+            <output expression="&quot;&#1084;&#1072;&#1096;&#1080;&#1085;&#1072;: &quot; &amp; cars" newline="True"/>
+            <output expression="&quot;&#1074;&#1099;&#1088;&#1091;&#1095;&#1082;&#1072;: &quot; &amp; revenue" newline="True"/>
         </body>
     </function>
 </flowgorithm>
