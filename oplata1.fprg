@@ -4,10 +4,10 @@
         <attribute name="name" value="&#1086;&#1087;&#1083;&#1072;&#1090;&#1072;"/>
         <attribute name="authors" value="Ravshanov-Rasul"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-17 10:38:19 "/>
+        <attribute name="saved" value="2026-12-19 10:26:43 "/>
         <attribute name="created" value="UmF2c2hhbm92LVJhc3VsO1BDLTEzOzIwMjYtMTItMTY7IjA5OjQ3OjExICI7MzAwNQ=="/>
         <attribute name="edited" value="UmF2c2hhbm92LVJhc3VsO1BDLTEzOzIwMjYtMTItMTY7IjEwOjUwOjQwICI7NDszMTA0"/>
-        <attribute name="edited" value="VXNlcjtERVNLVE9QLTIxT1JORkY7MjAyNi0xMi0xNzsiMTA6Mzg6MTkgIjsyOzI3ODM="/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLTIxT1JORkY7MjAyNi0xMi0xOTsiMTA6MjY6NDMgIjszOzI3ODA="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -60,6 +60,7 @@
                     <input variable="minutes"/>
                 </else>
             </if>
+            <output expression="&quot;&#1079;&#1072;&#1074;&#1077;&#1088;&#1096;&#1077;&#1085;&#1080;&#1077; &#1087;&#1088;&#1086;&#1075;&#1088;&#1072;&#1084;&#1084;&#1099;&quot;" newline="True"/>
             <output expression="&quot;&#1084;&#1072;&#1096;&#1080;&#1085;&#1072;: &quot; &amp; cars" newline="True"/>
             <output expression="&quot;&#1074;&#1099;&#1088;&#1091;&#1095;&#1082;&#1072;: &quot; &amp; revenue" newline="True"/>
         </body>
